@@ -1,0 +1,18 @@
+identity:
+  author: gelonsoft
+  name: gelonsoft-md-to-ppt
+  label:
+    en_US: PPT
+    zh_Hans: PPT
+    pt_BR: PPT
+  description:
+    en_US: Convert Markdown content to PowerPoint presentations
+    zh_Hans: 将Markdown内容转换为PowerPoint演示文稿
+    pt_BR: Converter conteúdo Markdown para apresentações PowerPoint
+    ru_RU: Конвертер Markdown в PowerPoint презентацию
+  icon: icon.svg
+tools:
+  - tools/ppt.yaml
+extra:
+  python:
+    source: provider/ppt.py

@@ -1,0 +1,64 @@
+identity:
+  name: gelonsoft-md-to-ppt
+  author: gelonsoft
+  label:
+    en_US: Markdown to PPTX Converter
+    zh_Hans: Markdown转PPTX转换器
+    pt_BR: Conversor de Markdown para PPTX
+    ru_RU: Конвертер Markdown в PowerPoint презентацию
+description:
+  human:
+    en_US: Convert Markdown content to a PPTX (PowerPoint) presentation
+    zh_Hans: 将Markdown内容转换为PPTX（PowerPoint）演示文稿
+    pt_BR: Converter conteúdo Markdown para uma apresentação PPTX (PowerPoint)
+    ru_RU: Конвертер Markdown в PowerPoint презентацию
+  llm: Инструмент, который преобразует текст в формате Markdown в презентации формата Microsoft PowerPoint PPTX, сохраняя форматирование, структуру и поддерживая базовые макеты слайдов.
+parameters:
+  - name: markdown_content
+    type: string
+    required: true
+    label:
+      en_US: Markdown Content
+      zh_Hans: Markdown内容
+      pt_BR: Conteúdo Markdown
+      ru_RU: Содержимое в Markdown
+    human_description:
+      en_US: The Markdown content to be converted to PowerPoint presentation
+      zh_Hans: 要转换为PowerPoint演示文稿的Markdown内容
+      pt_BR: O conteúdo Markdown a ser convertido para apresentação PowerPoint
+      ru_RU: Содержимое Markdown, которое необходимо преобразовать в презентацию PowerPoint.
+    llm_description: Содержимое Markdown, которое будет преобразовано в презентацию PowerPoint
+    form: llm
+  - name: title
+    type: string
+    required: false
+    label:
+      en_US: Presentation Title
+      zh_Hans: 演示文稿标题
+      pt_BR: Título da Apresentação
+      ru_RU: Название презентации
+    human_description:
+      en_US: The title of the PowerPoint presentation
+      zh_Hans: PowerPoint演示文稿的标题
+      pt_BR: O título da apresentação PowerPoint
+      ru_RU: Название презентации PowerPoint
+    llm_description: Название, которое будет использоваться для презентации PowerPoint
+    form: llm
+  - name: theme
+    type: string
+    required: false
+    label:
+      en_US: Presentation Theme
+      zh_Hans: 演示文稿主题
+      pt_BR: Tema da Apresentação
+      ru_RU: Тема презентации
+    human_description:
+      en_US: The theme/design to use for the presentation (default is 'default')
+      zh_Hans: 演示文稿使用的主题/设计（默认为'default'）
+      pt_BR: O tema/design a ser usado para a apresentação (padrão é 'default')
+      ru_RU: Тема/дизайн, используемый для презентации (по умолчанию — «default»)
+    llm_description: Визуальная тема для применения к слайдам презентации
+    form: llm
+extra:
+  python:
+    source: tools/ppt.py
